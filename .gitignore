@@ -39,3 +39,6 @@ lerna-debug.log*
 .env
 documentation
 src/*.gql
+
+.rush/
+rush-logs/

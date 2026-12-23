@@ -26,7 +26,6 @@ export class DatabaseHealthIndicator {
     } catch (error) {
       this.logger.error(error, 'Database connection failed');
       return indicator.down({
-        status: 'down',
         message: 'Database connection failed',
       });
     }
