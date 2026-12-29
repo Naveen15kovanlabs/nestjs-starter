@@ -1,4 +1,4 @@
-import { InterfaceType } from '@nestjs/graphql';
+import { Field, InterfaceType } from '@nestjs/graphql';
 
 @InterfaceType({ description: 'Represents a displayable error' })
 export abstract class DisplayableError {
@@ -8,5 +8,6 @@ export abstract class DisplayableError {
    * @type {string}
    * @memberof ErrorObject
    */
+  @Field()
   message!: string;
 }

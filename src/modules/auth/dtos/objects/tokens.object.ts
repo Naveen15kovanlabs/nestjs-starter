@@ -1,4 +1,4 @@
-import { ObjectType } from '@nestjs/graphql';
+import { Field, ObjectType } from '@nestjs/graphql';
 
 @ObjectType('Tokens')
 export class TokensObject {
@@ -8,5 +8,6 @@ export class TokensObject {
    * @type {string}
    * @memberof TokenObject
    */
+  @Field()
   accessToken!: string;
 }

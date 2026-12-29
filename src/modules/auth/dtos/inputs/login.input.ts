@@ -1,4 +1,4 @@
-import { InputType } from '@nestjs/graphql';
+import { Field, InputType } from '@nestjs/graphql';
 import { IsNotEmpty } from 'class-validator';
 
 @InputType()
@@ -11,6 +11,7 @@ export class LoginInput {
    * @memberof LoginDto
    */
   @IsNotEmpty()
+  @Field()
   login!: string;
 
   /**
@@ -21,5 +22,6 @@ export class LoginInput {
    * @memberof LoginDto
    */
   @IsNotEmpty()
+  @Field()
   password!: string;
 }

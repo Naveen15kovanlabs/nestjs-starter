@@ -12,6 +12,7 @@ export class UserObject {
    * @type {string}
    * @memberof UserDto
    */
+  @Field()
   email!: string;
 
   /**
@@ -20,6 +21,7 @@ export class UserObject {
    * @type {string}
    * @memberof UserObject
    */
+  @Field()
   name!: string;
 
   /**
@@ -29,6 +31,7 @@ export class UserObject {
    * @type {boolean}
    * @memberof UserDto
    */
+  @Field()
   verified!: boolean;
 
   /**
@@ -38,6 +41,7 @@ export class UserObject {
    * @type {Date}
    * @memberof UserDto
    */
+  @Field()
   createdAt!: Date;
 
   /**
@@ -47,5 +51,6 @@ export class UserObject {
    * @type {Date}
    * @memberof UserDto
    */
+  @Field()
   updatedAt!: Date;
 }

@@ -1,4 +1,4 @@
-import { ObjectType, createUnionType } from '@nestjs/graphql';
+import { Field, ObjectType, createUnionType } from '@nestjs/graphql';
 import { TokensObject } from '../objects/tokens.object';
 import { UserNotFoundError } from '../../../user/dtos/errors/user-not-found-error.object';
 
@@ -10,6 +10,7 @@ export class LoginSuccess {
    * @type {TokensObject}
    * @memberof LoginSuccess
    */
+  @Field(() => TokensObject)
   tokens!: TokensObject;
 }
 

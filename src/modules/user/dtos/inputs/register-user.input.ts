@@ -1,4 +1,4 @@
-import { InputType } from '@nestjs/graphql';
+import { Field, InputType } from '@nestjs/graphql';
 import { IsEmail, IsNotEmpty } from 'class-validator';
 
 @InputType()
@@ -11,6 +11,7 @@ export class RegisterUserInput {
    * @memberof RegisterUserDto
    */
   @IsEmail() // this will be applied and enforced by class-validator
+  @Field()
   email!: string;
 
   /**
@@ -21,5 +22,6 @@ export class RegisterUserInput {
    * @memberof RegisterUserDto
    */
   @IsNotEmpty()
+  @Field()
   password!: string;
 }
