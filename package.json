@@ -46,14 +46,13 @@
     "@nestjs/common": "^11.0.9",
     "@nestjs/config": "^4.0.0",
     "@nestjs/core": "^11.0.9",
-    "@nestjs/devtools-integration": "^0.2.0",
     "@nestjs/graphql": "^13.0.2",
     "@nestjs/jwt": "^11.0.0",
     "@nestjs/platform-express": "^11.0.9",
     "@nestjs/swagger": "^11.0.3",
     "@nestjs/terminus": "^11.0.0",
     "@scalar/nestjs-api-reference": "^0.4.1",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.1",
     "dataloader": "^2.2.2",
@@ -72,6 +71,7 @@
     "uuid": "^9.0.1"
   },
   "devDependencies": {
+    "@nestjs/devtools-integration": "^0.2.0",
     "@types/body-parser": "^2.2.0",
     "@types/jsonwebtoken": "^9.0.10",
     "@compodoc/compodoc": "^1.1.23",

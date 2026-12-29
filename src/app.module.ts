@@ -18,13 +18,15 @@ import { DataloaderService } from 'dataloader/dataloader.service';
 import { join } from 'path';
 import { formatGraphQLError } from 'common/graphql/errors';
 import { ApolloDriver, ApolloDriverConfig } from '@nestjs/apollo';
-import { DevtoolsModule } from '@nestjs/devtools-integration';
 
 @Module({
   imports: [
-    DevtoolsModule.register({
-      http: process.env.NODE_ENV !== 'production',
-    }),
+    // Production images contain only runtime dependencies.
+    ...(process.env.NODE_ENV === 'development'
+      ? [import('@nestjs/devtools-integration').then(({ DevtoolsModule }) =>
+          DevtoolsModule.register({ http: true }),
+        )]
+      : []),
     ConfigModule.forRoot({
       load: [configuration],
       isGlobal: true,
